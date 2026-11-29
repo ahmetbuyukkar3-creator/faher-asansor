@@ -37,7 +37,7 @@
 
   /* v14 kapaklar: her bölümün en iyi 2-3 karesi gözle seçildi (galeri sırasındaki yerleri).
      Kart yavaşça yakınlaşır, kapaklar sırayla birbirine geçer. Bilinmeyen bölüm ilk kareyi kullanır. */
-  const KAPAK = {kabin: [0, 2, 3], ozel: [0, 1, 2], 'kapi-buton': [2, 3, 7], makine: [0, 2, 5], montaj: [9, 2, 0],
+  const KAPAK = {kabin: [0, 2, 3], ozel: [0, 1, 2], 'kapi-buton': [2, 3, 7], makine: [0, 5, 1], montaj: [9, 2, 0],
     okul: [0, 1], guvenlik: [0, 3], depo: [0, 2, 3], kurumsal: [2, 0, 5]};
   const coverSet = c => {
     const ps = (KAPAK[c.id] || [0]).map(k => c.photos[k]).filter(Boolean);

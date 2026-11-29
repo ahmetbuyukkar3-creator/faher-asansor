@@ -327,6 +327,42 @@ window.FAHER_VITRIN = {
    "summary": "Akar ve Nagel makine grupları, sürücüler ve sahada kurulan kumanda panoları.",
    "photos": [
     {
+     "id": "AKAR1",
+     "thumb": "assets/g2/akar01t.webp",
+     "large": "assets/g2/akar01b.webp",
+     "mid": "assets/g2/akar01m.webp",
+     "midWidth": 825,
+     "width": 420,
+     "height": 560,
+     "largeWidth": 1350,
+     "largeHeight": 1800,
+     "caption": "Makine ve kumanda · 01"
+    },
+    {
+     "id": "AKAR2",
+     "thumb": "assets/g2/akar02t.webp",
+     "large": "assets/g2/akar02b.webp",
+     "mid": "assets/g2/akar02m.webp",
+     "midWidth": 825,
+     "width": 420,
+     "height": 560,
+     "largeWidth": 1350,
+     "largeHeight": 1800,
+     "caption": "Makine ve kumanda · 02"
+    },
+    {
+     "id": "AKAR3",
+     "thumb": "assets/g2/akar03t.webp",
+     "large": "assets/g2/akar03b.webp",
+     "mid": "assets/g2/akar03m.webp",
+     "midWidth": 825,
+     "width": 420,
+     "height": 560,
+     "largeWidth": 1350,
+     "largeHeight": 1800,
+     "caption": "Makine ve kumanda · 03"
+    },
+    {
      "id": "F030",
      "thumb": "assets/g2/makine01t.webp",
      "large": "assets/g2/makine01b.webp",
@@ -336,7 +372,7 @@ window.FAHER_VITRIN = {
      "height": 560,
      "largeWidth": 1350,
      "largeHeight": 1800,
-     "caption": "Makine ve kumanda · 01"
+     "caption": "Makine ve kumanda · 04"
     },
     {
      "id": "F075",
@@ -348,7 +384,7 @@ window.FAHER_VITRIN = {
      "height": 560,
      "largeWidth": 1350,
      "largeHeight": 1800,
-     "caption": "Makine ve kumanda · 02"
+     "caption": "Makine ve kumanda · 05"
     },
     {
      "id": "F077",
@@ -360,7 +396,7 @@ window.FAHER_VITRIN = {
      "height": 560,
      "largeWidth": 1350,
      "largeHeight": 1800,
-     "caption": "Makine ve kumanda · 03"
+     "caption": "Makine ve kumanda · 06"
     },
     {
      "id": "F145",
@@ -372,7 +408,7 @@ window.FAHER_VITRIN = {
      "height": 560,
      "largeWidth": 1350,
      "largeHeight": 1800,
-     "caption": "Makine ve kumanda · 04"
+     "caption": "Makine ve kumanda · 07"
     },
     {
      "id": "F150",
@@ -384,7 +420,7 @@ window.FAHER_VITRIN = {
      "height": 560,
      "largeWidth": 1350,
      "largeHeight": 1800,
-     "caption": "Makine ve kumanda · 05"
+     "caption": "Makine ve kumanda · 08"
     },
     {
      "id": "F021",
@@ -396,7 +432,7 @@ window.FAHER_VITRIN = {
      "height": 560,
      "largeWidth": 1350,
      "largeHeight": 1800,
-     "caption": "Makine ve kumanda · 06"
+     "caption": "Makine ve kumanda · 09"
     },
     {
      "id": "F022",
@@ -408,7 +444,7 @@ window.FAHER_VITRIN = {
      "height": 560,
      "largeWidth": 1350,
      "largeHeight": 1800,
-     "caption": "Makine ve kumanda · 07"
+     "caption": "Makine ve kumanda · 10"
     },
     {
      "id": "F023",
@@ -420,7 +456,7 @@ window.FAHER_VITRIN = {
      "height": 560,
      "largeWidth": 1350,
      "largeHeight": 1800,
-     "caption": "Makine ve kumanda · 08"
+     "caption": "Makine ve kumanda · 11"
     }
    ]
   },
